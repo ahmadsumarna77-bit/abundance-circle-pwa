@@ -20,6 +20,8 @@ import {
   BookOpen, 
   Edit3, 
   User, 
+  Users,
+  CreditCard,
   Play, 
   Pause, 
   RotateCcw, 
